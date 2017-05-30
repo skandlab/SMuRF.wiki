@@ -14,7 +14,7 @@ Furthermore, to ensure compatibility, make sure you are using the SMuRF software
 
 | SMuRF | Trained on bcbio-nextgen | Verified on bcbio-nextgen |
 | ------------- | ------------- | --------- |
-| v 1.0  | v 1.0.2 | v 1.0.2, 1.0.3 |
+| v1.0  | v1.0.2 | v1.0.2, v1.0.3 |
 
 # Running SMuRF 
 
