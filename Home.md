@@ -17,7 +17,7 @@ Furthermore, to ensure compatibility, make sure you are using the SMuRF software
 | v1.0  | v1.0.0 | v1.0.0 |
 | v1.4  | v1.0.3 | v1.0.3 |
 
-A new version of SMuRF trained/tested on bcbio-nextgen v1.0.3 will be released before mid July 2017.
+A new version of SMuRF trained/tested on bcbio-nextgen v1.0.8 will be released soon.
 
 # Running SMuRF 
 
