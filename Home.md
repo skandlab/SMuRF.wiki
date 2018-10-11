@@ -21,4 +21,4 @@ A new version of SMuRF trained/tested on bcbio-nextgen v1.0.8 will be released s
 
 # Running SMuRF 
 
-See [vignette](http://rpubs.com/huangwt/SMuRFvignette)
+See [Homepage](https://github.com/skandlab/SMuRF)
