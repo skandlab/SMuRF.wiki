@@ -48,7 +48,7 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 ![Fig.2](https://github.com/tyler5huang/images/blob/master/smurf-v2-DREAM-curve.png)
 
-Legend: SMuRF-2.0 (red), SMuRF-v1.6 (blue)
+**Legend**: SMuRF-2.0 (red), SMuRF-v1.6 (blue)
 
 </br>
 
