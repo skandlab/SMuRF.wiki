@@ -14,11 +14,11 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 #### Upgrades
 
-- bcbio-1.1.5 nextgen is updated from GenomeAnalysisToolkit (GATK)3 to [GATK4](https://gatk.broadinstitute.org/hc/en-us/articles/360036896772--Tool-Documentation-Index) introducing the industry-standard best practices in SNP and indel discovery. New features and filters in this pipeline changes the final output in your vcf files.
+- bcbio-1.1.5 nextgen is updated from GenomeAnalysisToolkit (GATK)3 to [GATK4](https://gatk.broadinstitute.org/hc/en-us/articles/360036896772--Tool-Documentation-Index) introducing industry-standard best practices in SNP and indel discovery. New features and filters in this pipeline changes the final output in your vcf files.
 
 - Strelka2 [(Kim _et al._ Nat Methods 2018)](https://www.nature.com/articles/s41592-018-0051-x) is a new and sensitive variant caller added to the bcbio pipeline. 
 
-- SMuRF 2.0 requires an updated version of the h2o package (3.26.0.7 and above) to properly load the pre-trained SNV and indel models. Productionizing of the models reduces the dependency on previous existing h2o versions.
+- SMuRF 2.0 requires an updated version of the h2o package (3.26.0.7 and above) to properly load the pre-trained SNV and indel models. Productionizing of the models reduces the dependency on specific h2o versions.
 
 - Save and re-process your SMuRF output easily with the new embedded functions to quickly generate results for multiple test samples.
 
@@ -31,7 +31,6 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 - GATK4 improves the recall in both SNV and indel prediction (v1.6:GATK3, v2.0-4caller:GATK4).
 
 - New essential features from Strelka2 are incorporated into SMuRF's training models. Strelka2's features further improves the performance of SMuRF 2.0 by providing a higher sensitivity of the detection of the somatic mutations. (v2.0-4caller, v2.0-5caller)
-
 
 [insert figure here]
 
