@@ -1,6 +1,6 @@
 
 
-# Prerequisites
+### Prerequisites
 
 SMuRF depends on the output from the bcbio-nextgen _variant2_ workflow with the following options set in the bcbio-nextgen configuration YAML file: 
 
@@ -10,14 +10,11 @@ SMuRF depends on the output from the bcbio-nextgen _variant2_ workflow with the 
 * ``remove_lcr: false``
 * ``variantcaller: [mutect2,freebayes,vardict,varscan]``
 
-Furthermore, to ensure compatibility, make sure you are using the SMuRF software version that have been tested with a given bcbio-nextgen software version.
+Furthermore, to ensure compatibility, make sure you are using the SMuRF software version that has been tested with a given bcbio-nextgen software version.
 
-| SMuRF | Trained on bcbio-nextgen | Verified on bcbio-nextgen |
-| ------------- | ------------- | --------- |
-| v1.0  | v1.0.0 | v1.0.0 |
-| v1.4  | v1.0.3 | v1.0.3 |
-| v1.6  | v1.0.8 | v1.0.8 |
+| SMuRF | Trained and verified on bcbio-nextgen | 
+| ------------- | ------------- | 
+| v1.0  | v1.0.0 | 
+| v1.4  | v1.0.3 | 
+| v1.6  | v1.0.8 | 
 
-# Running SMuRF 
-
-See [Homepage](https://github.com/skandlab/SMuRF)
