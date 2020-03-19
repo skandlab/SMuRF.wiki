@@ -32,7 +32,9 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 - New essential features from Strelka2 are incorporated into SMuRF's training models. Strelka2's features further improves the performance of SMuRF 2.0 by providing a higher sensitivity of the detection of the somatic mutations. (v2.0-4caller, v2.0-5caller)
 
-[insert figure here]
+</br>
+
+![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve.png)
 
 </br>
 
@@ -42,7 +44,9 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 - We continue to perform internal benchmarks on validated datasets (deep/targeted sequencing) to fine-tune SMuRF's training models.
 
-[insert figure here]
+</br>
+
+![Fig.2](https://github.com/tyler5huang/images/blob/master/smurf-v2-DREAM-curve.png)
 
 Legend: SMuRF-2.0 (red), SMuRF-v1.6 (blue)
 
