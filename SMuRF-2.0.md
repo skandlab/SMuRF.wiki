@@ -34,7 +34,7 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 </br>
 
-![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve.png)
+![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve-2.png)
 
 </br>
 
