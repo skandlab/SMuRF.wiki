@@ -17,4 +17,5 @@ Furthermore, to ensure compatibility, make sure you are using the SMuRF software
 | v1.0  | v1.0.0 | 
 | v1.4  | v1.0.3 | 
 | v1.6  | v1.0.8 | 
+| v2.0  | v1.1.5 |
 
