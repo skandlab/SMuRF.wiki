@@ -55,4 +55,4 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 #### SMuRF 2.0 release date
 
 - Beta testing: _Mar 2020_
-- Rollout: _April 2020_
+- Rollout: _May 2020_
