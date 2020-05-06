@@ -42,7 +42,7 @@ _New year, new me._ SMuRF 2.0 incorporates the output of 5 vcf callers from the 
 
 - Benchmark using independent data from the DREAM Somatic Mutation Challenge (artificial tumor data) show that SMuRF 2.0 continue to perform optimally or better (DREAM1 & DREAM2) than SMuRF v1.6  [(Ewing _et al._, Nat. Methods 2015)](https://www.nature.com/articles/nmeth.3407)
 
-- We will continue to perform internal benchmarks on validated datasets (deep/targeted sequencing) to fine-tune SMuRF's training models.
+- We continue to perform internal benchmarks on validated datasets (deep/targeted sequencing) to fine-tune SMuRF's training models.
 
 </br>
 
