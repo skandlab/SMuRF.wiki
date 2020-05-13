@@ -32,7 +32,12 @@ SMuRF 2.0 incorporates the output of 5 somatic variant callers from the latest b
 
 </br>
 
-![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve-2.png)
+![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve-3.png)
+
+</br>
+</br>
+
+**Performance of SMuRF 2.0**. Precision-recall profiles for individual somatic mutation callers and SMuRF evaluated on SNV and indels using 20% withheld test data. SMuRF models were trained on 80% matched tumour-normal WGS data from a chronic lymphocytic leukemia (CLL) patient and a medulloblastoma (MB) patient [(Alioto _et al._, Nat. Comms 2015)](https://www.nature.com/articles/ncomms10001). To generate variations in sequencing coverage and tumour purity, noise was injected into the training and testing data; 1: normal samples down-sampled to 30x coverage, 2&3: lowered purity tumour samples spiked in with either 20x or 40x normal reads respectively (70% and 55% purity).
 
 </br>
 
