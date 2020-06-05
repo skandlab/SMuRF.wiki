@@ -22,7 +22,7 @@ SMuRF 2.0 incorporates the output of 5 somatic variant callers from the latest b
 
 </br>
 
-#### Improve somatic mutation calling
+#### Improved somatic mutation calling
  
 - SMuRF's pre-trained models are trained using cross-validation, with performance estimated on multiple independent test sets. 
 
