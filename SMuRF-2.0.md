@@ -32,7 +32,7 @@ SMuRF 2.0 incorporates the output of 5 somatic variant callers from the latest b
 
 </br>
 
-![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve-3.png)
+![Fig.1](https://github.com/tyler5huang/images/blob/master/smurf-v2-PR-curve-4.png)
 
 </br>
 </br>
